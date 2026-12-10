@@ -1,0 +1,94 @@
+{
+  "title": "Greetings",
+  "lessons": [
+    {
+      "id": "greet_hello",
+      "title": "Hello",
+      "words": [
+        {"word": "Moni", "meaning": "Hello"},
+        {"word": "Muli bwanji?", "meaning": "How are you?"},
+        {"word": "Ndili bwino", "meaning": "I am fine"},
+        {"word": "Kaya inu?", "meaning": "And you?"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "target", "prompt": "Hello",
+         "options": ["Moni", "Muli bwanji?", "Ndili bwino"], "answer": "Moni"},
+        {"type": "multiple_choice", "to": "en", "prompt": "Muli bwanji?",
+         "options": ["How are you?", "I am fine", "And you?"], "answer": "How are you?"},
+        {"type": "translate", "to": "en", "prompt": "Ndili bwino",
+         "answers": ["I am fine", "I'm fine", "I am well", "I'm well", "I am good", "I'm good", "Fine"]},
+        {"type": "word_bank", "to": "target", "prompt": "I am fine, and you?",
+         "tiles": ["Ndili", "bwino", "kaya", "inu", "moni"], "answer": "Ndili bwino kaya inu"},
+        {"type": "translate", "to": "target", "prompt": "How are you?",
+         "answers": ["Muli bwanji"]},
+        {"type": "word_bank", "to": "target", "prompt": "Hello, how are you?",
+         "tiles": ["Moni", "muli", "bwanji", "bwino"], "answer": "Moni muli bwanji"}
+      ]
+    },
+    {
+      "id": "greet_thanks",
+      "title": "Thank you, yes and no",
+      "words": [
+        {"word": "Zikomo", "meaning": "Thank you"},
+        {"word": "Zikomo kwambiri", "meaning": "Thank you very much"},
+        {"word": "Inde", "meaning": "Yes"},
+        {"word": "Iyayi", "meaning": "No (also: Ayi)"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "target", "prompt": "Thank you",
+         "options": ["Zikomo", "Moni", "Inde"], "answer": "Zikomo"},
+        {"type": "translate", "to": "en", "prompt": "Inde",
+         "answers": ["Yes"]},
+        {"type": "translate", "to": "target", "prompt": "No",
+         "answers": ["Iyayi", "Ayi"]},
+        {"type": "translate", "to": "target", "prompt": "Thank you very much",
+         "answers": ["Zikomo kwambiri"]},
+        {"type": "word_bank", "to": "target", "prompt": "Yes, thank you",
+         "tiles": ["Inde", "zikomo", "iyayi", "kwambiri"], "answer": "Inde zikomo"},
+        {"type": "multiple_choice", "to": "en", "prompt": "Iyayi, zikomo",
+         "options": ["No, thank you", "Yes, thank you", "Thank you very much"], "answer": "No, thank you"}
+      ]
+    },
+    {
+      "id": "greet_bye",
+      "title": "Goodbye",
+      "words": [
+        {"word": "Tsalani bwino", "meaning": "Goodbye / stay well (said by the one leaving)"},
+        {"word": "Pitani bwino", "meaning": "Go well (said to the one leaving)"},
+        {"word": "Tionana", "meaning": "See you"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "en", "prompt": "Tsalani bwino",
+         "options": ["Stay well", "Go well", "See you"], "answer": "Stay well"},
+        {"type": "multiple_choice", "to": "target", "prompt": "Go well",
+         "options": ["Pitani bwino", "Tsalani bwino", "Ndili bwino"], "answer": "Pitani bwino"},
+        {"type": "translate", "to": "en", "prompt": "Tionana",
+         "answers": ["See you", "See you later", "We will see each other"]},
+        {"type": "word_bank", "to": "target", "prompt": "Thank you, go well",
+         "tiles": ["Zikomo", "pitani", "bwino", "tsalani"], "answer": "Zikomo pitani bwino"},
+        {"type": "translate", "to": "target", "prompt": "Stay well",
+         "answers": ["Tsalani bwino"]}
+      ]
+    },
+    {
+      "id": "greet_names",
+      "title": "Names",
+      "words": [
+        {"word": "Dzina langa ndine ...", "meaning": "My name is ..."},
+        {"word": "Dzina lanu ndani?", "meaning": "What is your name?"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "en", "prompt": "Dzina langa ndine Banda",
+         "options": ["My name is Banda", "What is your name?", "Banda is fine"], "answer": "My name is Banda"},
+        {"type": "word_bank", "to": "target", "prompt": "My name is Tiwonge",
+         "tiles": ["Dzina", "langa", "ndine", "Tiwonge", "lanu", "ndani"], "answer": "Dzina langa ndine Tiwonge"},
+        {"type": "multiple_choice", "to": "target", "prompt": "What is your name?",
+         "options": ["Dzina lanu ndani?", "Dzina langa ndine Phiri", "Muli bwanji?"], "answer": "Dzina lanu ndani?"},
+        {"type": "translate", "to": "en", "prompt": "Dzina langa ndine Phiri",
+         "answers": ["My name is Phiri", "I am Phiri", "I'm Phiri"]},
+        {"type": "translate", "to": "target", "prompt": "My name is Mwale",
+         "answers": ["Dzina langa ndine Mwale"]}
+      ]
+    }
+  ]
+}

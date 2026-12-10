@@ -1,0 +1,9 @@
+{
+  "language": "nyanja",
+  "name": "Nyanja",
+  "native_name": "Chinyanja",
+  "status": "draft: needs review by native speakers",
+  "tts_model": "facebook/mms-tts-nya",
+  "spelling_folds": [],
+  "units": ["01_greetings.json"]
+}
