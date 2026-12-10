@@ -1,0 +1,94 @@
+{
+  "title": "Greetings",
+  "lessons": [
+    {
+      "id": "greet_hello",
+      "title": "Hello",
+      "words": [
+        {"word": "Mwapoleni", "meaning": "Hello / good day (respectful)"},
+        {"word": "mukwai", "meaning": "polite word of respect (sir / madam / please)"},
+        {"word": "Muli shani?", "meaning": "How are you?"},
+        {"word": "Ndi bwino", "meaning": "I am fine"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "target", "prompt": "Hello",
+         "options": ["Mwapoleni", "Muli shani?", "Ndi bwino"], "answer": "Mwapoleni"},
+        {"type": "multiple_choice", "to": "en", "prompt": "Muli shani?",
+         "options": ["How are you?", "I am fine", "Hello"], "answer": "How are you?"},
+        {"type": "translate", "to": "en", "prompt": "Ndi bwino",
+         "answers": ["I am fine", "I'm fine", "I am well", "I'm well", "I am good", "I'm good", "Fine"]},
+        {"type": "multiple_choice", "to": "en", "prompt": "mukwai",
+         "options": ["a polite word of respect", "goodbye", "I am fine"], "answer": "a polite word of respect"},
+        {"type": "word_bank", "to": "target", "prompt": "Hello, how are you?",
+         "tiles": ["Mwapoleni", "muli", "shani", "ndi", "bwino"], "answer": "Mwapoleni muli shani"},
+        {"type": "translate", "to": "target", "prompt": "I am fine",
+         "answers": ["Ndi bwino"]}
+      ]
+    },
+    {
+      "id": "greet_thanks",
+      "title": "Thank you, yes and no",
+      "words": [
+        {"word": "Natotela", "meaning": "Thank you"},
+        {"word": "Natotela sana", "meaning": "Thank you very much"},
+        {"word": "Ee", "meaning": "Yes"},
+        {"word": "Awe", "meaning": "No"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "target", "prompt": "Thank you",
+         "options": ["Natotela", "Mwapoleni", "Awe"], "answer": "Natotela"},
+        {"type": "translate", "to": "en", "prompt": "Ee",
+         "answers": ["Yes"]},
+        {"type": "translate", "to": "en", "prompt": "Awe",
+         "answers": ["No"]},
+        {"type": "word_bank", "to": "target", "prompt": "Yes, thank you",
+         "tiles": ["Ee", "natotela", "awe", "sana"], "answer": "Ee natotela"},
+        {"type": "translate", "to": "target", "prompt": "Thank you very much",
+         "answers": ["Natotela sana"]},
+        {"type": "multiple_choice", "to": "en", "prompt": "Awe, natotela",
+         "options": ["No, thank you", "Yes, thank you", "Thank you very much"], "answer": "No, thank you"}
+      ]
+    },
+    {
+      "id": "greet_bye",
+      "title": "Goodbye",
+      "words": [
+        {"word": "Shalapo", "meaning": "Goodbye (said by the one leaving to one person staying)"},
+        {"word": "Shalenipo", "meaning": "Goodbye (to several people, or respectful)"},
+        {"word": "Mwende bwino", "meaning": "Go well (said to someone leaving)"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "en", "prompt": "Shalapo",
+         "options": ["Goodbye", "Hello", "Thank you"], "answer": "Goodbye"},
+        {"type": "multiple_choice", "to": "target", "prompt": "Go well",
+         "options": ["Mwende bwino", "Ndi bwino", "Shalenipo"], "answer": "Mwende bwino"},
+        {"type": "translate", "to": "en", "prompt": "Mwende bwino",
+         "answers": ["Go well", "Travel well", "Safe journey"]},
+        {"type": "word_bank", "to": "target", "prompt": "Thank you, go well",
+         "tiles": ["Natotela", "mwende", "bwino", "shalapo"], "answer": "Natotela mwende bwino"},
+        {"type": "translate", "to": "target", "prompt": "Goodbye (to several people)",
+         "answers": ["Shalenipo"]}
+      ]
+    },
+    {
+      "id": "greet_names",
+      "title": "Names",
+      "words": [
+        {"word": "Ishina lyandi ni ...", "meaning": "My name is ..."},
+        {"word": "Ishina lyenu nimwe bani?", "meaning": "What is your name? (respectful)"}
+      ],
+      "exercises": [
+        {"type": "multiple_choice", "to": "en", "prompt": "Ishina lyandi ni Mutale",
+         "options": ["My name is Mutale", "What is your name?", "Mutale is fine"], "answer": "My name is Mutale"},
+        {"type": "word_bank", "to": "target", "prompt": "My name is Chanda",
+         "tiles": ["Ishina", "lyandi", "ni", "Chanda", "lyenu", "bani"], "answer": "Ishina lyandi ni Chanda"},
+        {"type": "multiple_choice", "to": "target", "prompt": "What is your name?",
+         "options": ["Ishina lyenu nimwe bani?", "Ishina lyandi ni Bwalya", "Muli shani?"], "answer": "Ishina lyenu nimwe bani?"},
+        {"type": "translate", "to": "en", "prompt": "Ishina lyandi ni Bwalya",
+         "answers": ["My name is Bwalya", "I am Bwalya", "I'm Bwalya"]},
+        {"type": "translate", "to": "target", "prompt": "My name is Mulenga",
+         "answers": ["Ishina lyandi ni Mulenga"]}
+      ]
+    }
+  ]
+}

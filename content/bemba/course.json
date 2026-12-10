@@ -1,0 +1,9 @@
+{
+  "language": "bemba",
+  "name": "Bemba",
+  "native_name": "Ichibemba",
+  "status": "draft: needs review by native speakers",
+  "tts_model": "facebook/mms-tts-bem",
+  "spelling_folds": [["ch", "c"]],
+  "units": ["01_greetings.json"]
+}

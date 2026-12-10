@@ -1,0 +1,6 @@
+# Only needed to generate placeholder pronunciation clips (scripts/generate_audio.py),
+# not to run the API. CPU-only PyTorch is enough.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+transformers>=4.40
+numpy>=1.26
